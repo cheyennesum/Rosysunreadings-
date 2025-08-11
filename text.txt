@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rosy Sun Tarot</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #fff9f7;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 50px 20px;
+      background: linear-gradient(135deg, #f8b4b4, #ffd6a5);
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin: 0;
+      color: #6b1e28;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+      color: #6b1e28;
+    }
+    section {
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+    }
+    .cta-button {
+      display: inline-block;
+      margin-top: 20px;
+      background: #e35d6a;
+      color: white;
+      padding: 15px 25px;
+      text-decoration: none;
+      font-size: 1.1em;
+      border-radius: 6px;
+      transition: background 0.3s;
+    }
+    .cta-button:hover {
+      background: #c94a58;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #888;
+      border-top: 1px solid #eee;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rosy Sun Tarot</h1>
+  <p>Intuitive Tarot & Astrology Readings for Clarity and Empowerment</p>
+</header>
+
+<section>
+  <h2>Welcome</h2>
+  <p>
+    At Rosy Sun Tarot, I offer intuitive, spirit-guided readings to bring you clarity, insight, and a renewed sense of direction. 
+    Whether you’re seeking guidance in love, career, or your spiritual path, each reading is tailored to your unique energy and questions.
+  </p>
+
+  <h2>How It Works</h2>
+  <p>
+    Choose your reading, submit your question or focus area, and receive a thoughtful, in-depth interpretation delivered straight to your inbox. 
+    All sessions are conducted with care, compassion, and a deep respect for your journey.
+  </p>
+
+  <!-- Replace the link below with your PayPal, Stripe, or Etsy checkout URL -->
+  <a class="cta-button" href="https://www.paypal.com/your-checkout-link" target="_blank">Book a Reading</a>
+</section>
+
+<section>
+  <h2>Testimonials</h2>
+  <p><em>"An incredibly accurate and healing reading. I felt seen and understood."</em> – A.G.</p>
+  <p><em>"Rosy Sun Tarot gave me the clarity I needed to move forward with confidence."</em> – K.M.</p>
+</section>
+
+<footer>
+  © 2025 Rosy Sun Tarot | Contact: youremail@example.com
+</footer>
+
+</body>
+</html>
